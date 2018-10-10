@@ -18,10 +18,10 @@ Each tagged commit. See: https://git-scm.com/book/en/v2/Git-Basics-Tagging.
 
 ```bash
 git tag -a v2018.10 XXXXXXX -m "October 2018"
-
-
+git push origin v2018.10
 ```
 
+Published URLs:
 
 - https://prodisogeohelp.z28.web.core.windows.net/ 
 - http://help.isogeo.com/
