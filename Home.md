@@ -25,3 +25,19 @@ Published URLs:
 
 - https://prodisogeohelp.z28.web.core.windows.net/ 
 - http://help.isogeo.com/
+
+### Tag naming rules
+
+Take care about tag name, which are filtered in CI config:
+
+* `v2018.10`: OK
+* `v2018-10` or `v2018.10.1`: won't trigger
+
+To rename a tag:
+
+``` git
+git tag new old
+git tag -d old
+git push origin :refs/tags/old
+git push --tags
+```
