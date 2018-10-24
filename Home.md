@@ -30,8 +30,8 @@ Published URLs:
 
 Take care about tag name, which are filtered in CI config:
 
-* `v2018.10`: OK
-* `v2018-10` or `v2018.10.1`: won't trigger
+* `v2018.10` or `v2018.10.1`: OK
+* `v2018-10`: won't trigger
 
 To rename a tag:
 
