@@ -2,10 +2,6 @@
 
 ## Environnement de développement
 
-Caractéristiques :
-
-* utilisation de l'API en QA (certificat SSL requis + exception navigateur)
-
 ### NodeJS et yarn
 
 Installer :
@@ -37,6 +33,8 @@ Une fois les prérequis installés, visualiser le site en local :
 
 ```powershell
 yarn dev
+# ou
+yarn gitbook serve
 ```
 
-Ouvrir <http://localhost:400>.
+Ouvrir <http://localhost:4000>.

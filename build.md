@@ -14,6 +14,14 @@ Le dossier final est `_book`.
 
 ## Déploiement
 
+Le déploiement est assuré par [CircleCI](https://circleci.com/gh/isogeo). La configuration se fait via les fichiers `.circleci/config.yml` contenus dans chaque dépôt.
+
+> Voir [un exemple de configuration de CircleCI](https://github.com/isogeo/doc-admin/blob/master/.circleci/config.yml).
+
+Il pointe sur des stockages Azure configurés pour faire de l'hébergement.
+
+> Consulter [la documentation sur l'hébergement de contenus statiques via le stockage Azure](https://docs.microsoft.com/fr-fr/azure/storage/blobs/storage-blob-static-website).
+
 ### Déploiement en QA
 
 Chaque commit publié sur la branche `master`de chaque dépôt déclenche un déploiement en QA :
@@ -44,7 +52,7 @@ URLs finales :
 Les étiquettes des commits doivent respecter un certain formalisme, qui est filtré par la configuration de CircleCI :
 
 - `v2018.10` ou `v2018.10.1`: OK
-- `v2018-10` : ne déclenchera pas de msie en production
+- `v2018-10` : ne déclenchera pas de mise en production
 
 En cas d'erreur, il est possible de renommer une étiquette :
 
