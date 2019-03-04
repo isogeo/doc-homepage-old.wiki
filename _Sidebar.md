@@ -12,7 +12,6 @@
 - [Environnement](development)
 - [Structure du code](code)
 - [Build et déploiement](build)
-- [Tests](tests)
 
 ## Autres
 
