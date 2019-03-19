@@ -52,7 +52,7 @@ URLs finales :
 Les étiquettes des commits doivent respecter un certain formalisme, qui est filtré par la configuration de CircleCI :
 
 - `v2018.10` ou `v2018.10.1`: OK
-- `v2018-10` : ne déclenchera pas de mise en production
+- `v2018-10` ou `2018.10` (sans le *v*) : ne déclencheront pas de mise en production
 
 En cas d'erreur, il est possible de renommer une étiquette :
 
