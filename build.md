@@ -38,8 +38,8 @@ Chaque commit étiqueté (*tagged*) publié sur la branche *master* déclenche u
 Commande exemple dans un terminal *git*, où `XXXXXX` est la signature (hash) du commit :
 
 ```git
-git tag -a v2018.10 XXXXXXX -m "October 2018"
-git push origin v2018.10
+git tag -a 2019.09 XXXXXXX -m "October 2018"
+git push origin 2019.09
 ```
 
 URLs finales :
