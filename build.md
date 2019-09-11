@@ -14,9 +14,9 @@ Le dossier final est `_book`.
 
 ## Déploiement
 
-Le déploiement est assuré par [CircleCI](https://circleci.com/gh/isogeo). La configuration se fait via les fichiers `.circleci/config.yml` contenus dans chaque dépôt.
+Le déploiement est assuré par [Azure DevOps](https://dev.azure.com/isogeo/Documentations/_build). La configuration se fait via les fichiers `azure-pipelines.yml` contenus dans chaque dépôt.
 
-> Voir [un exemple de configuration de CircleCI](https://github.com/isogeo/doc-admin/blob/master/.circleci/config.yml).
+> Voir [un exemple de configuration de CircleCI](https://github.com/isogeo/doc-admin/blob/master/azure-pipelines.yml).
 
 Il pointe sur des stockages Azure configurés pour faire de l'hébergement.
 
@@ -24,7 +24,7 @@ Il pointe sur des stockages Azure configurés pour faire de l'hébergement.
 
 ### Déploiement en QA
 
-Chaque commit publié sur la branche `master`de chaque dépôt déclenche un déploiement en QA :
+Chaque commit publié sur la branche `master` de chaque dépôt déclenche un déploiement en QA :
 
 - <https://qaisogeohelp.z28.web.core.windows.net/>
 - <http://help.qa.isogeo.com/>
@@ -49,7 +49,10 @@ URLs finales :
 
 #### Règles d'étiquetage
 
-Les étiquettes des commits doivent respecter un certain formalisme. Regarder dans les tags précédents.
+Les étiquettes des commits doivent respecter un certain formalisme. Les aides en ligne n'étant que du contenu, elles ne respectent pas Semver mais un numéro de version basé sur l'année et le mois. Exemples :
+
+* 2019.09 : version publiée en septembre 2019
+* 2019.09.1 pour une version correctrice de la version publiée en septembre 2019
 
 En cas d'erreur, il est possible de renommer une étiquette :
 
