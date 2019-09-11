@@ -31,7 +31,7 @@ Chaque commit publié sur la branche `master` de chaque dépôt déclenche un d�
 
 ### Déploiement en PROD
 
-Chaque commit étiqueté (*tagged*) publié sur la branche *master* déclenche un déploiement en production.
+Chaque commit étiqueté (*tagged*) publié sur la branche *master* déclenche un déploiement en production. Le commit doit être étiqueté par un membre ayant les droits Github de publication sur le dépôt correspondant.
 
 > Pour comprendre l'étiquetage des commits, voir <https://git-scm.com/book/en/v2/Git-Basics-Tagging>.
 
