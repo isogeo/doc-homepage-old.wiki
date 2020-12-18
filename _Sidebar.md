@@ -12,6 +12,7 @@
 - [Environnement](development)
 - [Structure du code](code)
 - [Build et déploiement](build)
+- [Mise en place de l'HTTPS](https)
 
 ## Autres
 

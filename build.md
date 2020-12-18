@@ -14,11 +14,7 @@ Le dossier final est `_book`.
 
 ## Déploiement
 
-Le déploiement est assuré par [Azure DevOps](https://dev.azure.com/isogeo/Documentations/_build). La configuration se fait via les fichiers `azure-pipelines.yml` contenus dans chaque dépôt.
-
-> Voir [un exemple de configuration de CircleCI](https://github.com/isogeo/doc-admin/blob/master/azure-pipelines.yml).
-
-Il pointe sur des stockages Azure configurés pour faire de l'hébergement.
+Le déploiement est assuré par [Azure DevOps](https://dev.azure.com/isogeo/Documentations/_build). La configuration se fait via les fichiers `azure-pipelines.yml` contenus dans chaque dépôt. Il pointe sur des stockages Azure configurés pour faire de l'hébergement.
 
 > Consulter [la documentation sur l'hébergement de contenus statiques via le stockage Azure](https://docs.microsoft.com/fr-fr/azure/storage/blobs/storage-blob-static-website).
 
@@ -32,8 +28,9 @@ Chaque commit publié sur la branche `master` de chaque dépôt déclenche un d�
 ### Déploiement en PROD
 
 Le déploiement en production suit les [Development Guidelines d'Isogeo](http://help.isogeo.com/development-guidelines/git/workflow/#publication-mise-en-production).
+Pour déployer en production, il faut effectuer un tag sur `master`.
 
 URLs finales :
 
 - <https://prodisogeohelp.z28.web.core.windows.net/>
-- <http://help.isogeo.com/>
+- <https://help.isogeo.com/>
