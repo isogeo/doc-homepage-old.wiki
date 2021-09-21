@@ -17,3 +17,4 @@
 ## Autres
 
 - [Ressources](resources)
+- [Client secret](client_secret)
