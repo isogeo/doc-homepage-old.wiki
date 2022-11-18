@@ -13,6 +13,7 @@
 - [Structure du code](code)
 - [Build et déploiement](build)
 - [Mise en place de l'HTTPS](https)
+- [Rafraichir le cache](cache)
 
 ## Autres
 
