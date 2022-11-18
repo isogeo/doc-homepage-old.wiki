@@ -6,3 +6,5 @@ Avec l'utilisation du Azure CDN, l'aide en ligne est mise en cache et lors des f
 * dans la vue d'ensemble, cliquer sur le bouton _Vider_,
 * sélectionner le point de terminaison _prodisogeohelp.azureedge.net_, et cocher _Vider tout_, puis valider.
 * attendre quelques secondes, puis accéder à vos changements dans l'aide en ligne. Il se peut que les modifications ne soient pas tout de suite visibles, et que vous ayez besoin de vider également le cache de votre navigateur.
+
+![Rafraichir le cache](azure_cdn_cache.png)
