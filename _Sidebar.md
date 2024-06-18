@@ -19,3 +19,4 @@
 
 - [Ressources](resources)
 - [Client secret](client_secret)
+- [Vérifier l'utilisation des images](check_unused_assets)
